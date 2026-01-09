@@ -1,0 +1,15 @@
+{
+  "name": "Igreja Esperança",
+  "short_name": "Igreja",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/167/167707.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
